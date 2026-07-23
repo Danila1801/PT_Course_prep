@@ -1,0 +1,4 @@
+# Large source binaries — study from the .md files instead.
+# (Kept locally; not pushed so the repo stays light.)
+*.pdf
+*.docx
